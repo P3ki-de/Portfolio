@@ -18,6 +18,10 @@ function App() {
                 <Gallery />
             </div>
       </div>
+
+      <div className="Stopka">
+        Version 1.0.0.2
+      </div>
     </>
   )
 }
