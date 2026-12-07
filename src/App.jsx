@@ -2,9 +2,6 @@ import Gallery from './components/Gallery.jsx';
 import Expandable from './components/Expanded.jsx';
 import './App.css';
 
-function openup(){
-
-}
 
 function App() {
 
@@ -12,7 +9,7 @@ function App() {
   return (
     <>
       <div className="Main">
-            <div className="Main-Content" onClick={openup()}>
+            <div className="Main-Content" >
                 <Expandable />
             </div>
             <div className="Portfolio">
