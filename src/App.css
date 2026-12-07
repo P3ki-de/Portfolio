@@ -15,17 +15,17 @@
 
 .Portfolio{
  
-    width: 80%;
+    width: 160vh;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-top: 5%;
+    margin-top: 5vh;
 }
 .Psign{
     font-family: 'Grafitti';
-    font-size: 250%;
+    font-size: 5vh;
     text-align: center;
     &:hover {
         color: #252025;
@@ -36,5 +36,27 @@
         color: black;
         scale: 1;
         transition: all 0.5s ease;
+    }
+}
+
+@media(max-width: 768px) {
+    .Portfolio{
+        width: 20vw;
+        margin-top: 5vh;
+    }
+    .Psign{
+        font-family: 'Grafitti';
+        font-size: 2vw;
+        text-align: center;
+        &:hover {
+            color: #252025;
+            scale: 1.1;
+            transition: all 0.5s ease;
+        }
+        &:not(hover){
+            color: black;
+            scale: 1;
+            transition: all 0.5s ease;
+        }
     }
 }

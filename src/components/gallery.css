@@ -3,7 +3,8 @@
     width: 38vh;
     height: 50vh;
     margin-left: 1vh;
-    flex-grow: 1;
+
+
     &:hover{
         transform: scale(0.96);
         transition: 0.2s;
@@ -11,6 +12,26 @@
     &:not(hover){
         transform: scale(1);
         transition: 0.5s;
+    }
+}
+
+@media(max-width: 768px) {
+    .images{
+        width: 23vw;
+        height: 48vh;
+        margin-left: 1vh;
+        margin-top: 3vh;
+        display: grid;
+        gid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    
+        &:hover{
+            transform: scale(0.96);
+            transition: 0.2s;
+        }
+        &:not(hover){
+            transform: scale(1);
+            transition: 0.5s;
+        }
     }
 }
 

@@ -35,3 +35,27 @@
         transition: all 0.5s ease;
     }
 }
+
+@media(max-width: 768px) {
+    .Name{
+        cursor: 'pointer' ; 
+        font-family: 'Comicy';
+        font-size: 5vw;
+        font-weight: bold;
+        text-align: center;
+    }
+    .myd{
+        font-family: 'Comicy';
+        font-size: 2vw;
+        &:hover {
+            color: #252025;
+            scale: 1.1;
+            transition: all 0.5s ease;
+        }
+        &:not(hover){
+            color: black;
+            scale: 1;
+            transition: all 0.5s ease;
+        }
+    }
+}
