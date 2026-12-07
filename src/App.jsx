@@ -20,7 +20,7 @@ function App() {
       </div>
 
       <div className="Stopka">
-        Version 1.0.0.2 made by Philip "P3ki" Jankowski.
+        Version 1.0.1 made by Philip "P3ki" Jankowski. All rights reserved. 2026.
       </div>
     </>
   )
