@@ -1,0 +1,16 @@
+
+.images{
+    width: 38vh;
+    height: 50vh;
+    margin-left: 1vh;
+    flex-grow: 1;
+    &:hover{
+        transform: scale(0.98);
+        transition: 0.2s;
+    }
+    &:not(hover){
+        transform: scale(1);
+        transition: 0.5s;
+    }
+}
+

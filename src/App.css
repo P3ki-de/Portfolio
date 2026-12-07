@@ -1,0 +1,30 @@
+@font-face {
+  font-family: 'Grafitti';
+  src: url('/fonts/DonGraffiti.woff') format('woff'); ;
+}
+
+
+.Main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.Portfolio{
+ 
+    width: 160vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+}
+.Psign{
+    font-family: 'Grafitti';
+    font-size: 5vh;
+    text-align: center;
+}

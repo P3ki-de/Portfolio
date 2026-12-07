@@ -1,0 +1,26 @@
+@font-face {
+  font-family: 'Comicy';
+  src: url('/fonts/Comicy.woff') format('woff'); ;
+}
+
+.Name{
+    cursor: 'pointer' ; 
+    font-family: 'Comicy';
+    font-size: 12vh;
+    font-weight: bold;
+    margin:2vh;
+}
+
+.funkybutton {
+
+    font-family: 'Comicy';
+    font-size: 1vh;
+    text-align: center;
+}
+
+.myd{
+    font-family: 'Comicy';
+    font-size: 2vh;
+    text-align: center;
+    margin: 2vh;
+}
