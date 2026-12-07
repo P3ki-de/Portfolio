@@ -15,17 +15,17 @@
 
 .Portfolio{
  
-    width: 160vh;
+    width: 80%;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-top: 5vh;
+    margin-top: 5%;
 }
 .Psign{
     font-family: 'Grafitti';
-    font-size: 5vh;
+    font-size: 250%;
     text-align: center;
     &:hover {
         color: #252025;
