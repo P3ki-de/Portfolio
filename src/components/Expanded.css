@@ -2,20 +2,31 @@
   font-family: 'Comicy';
   src: url('/fonts/Comicy.woff') format('woff'); ;
 }
-
-.Name{
-    cursor: 'pointer' ; 
-    font-family: 'Comicy';
-    font-size: 12vh;
-    font-weight: bold;
-    margin:2vh;
+div{
+    user-select: none;
 }
 
+.Name {
+  cursor: pointer;
+  font-family: 'Comicy';
+  font-size: 12vh;
+  font-weight: bold;
+  margin: 2vh;
+  animation: Name 0.3s ease;
+}
 
+.Name.animate{
+    animation: pop 0.3s ease;
+}
+@keyframes pop {
+ 0%{scale: 1.0;}
+ 50% {scale: 1.05;}
+ 100% {scale: 1.0;}
+}
 .funkybutton {
 
     font-family: 'Comicy';
-    font-size: 1vh;
+    font-size: 3vh;
     text-align: center;
 }
 
@@ -40,10 +51,18 @@
     .Name{
         cursor: 'pointer' ; 
         font-family: 'Comicy';
-        font-size: 5vw;
+        font-size: 14vw;
         font-weight: bold;
         text-align: center;
     }
+    .Name.animate{
+    animation: pop2 0.3s ease;
+}
+    @keyframes pop2 {
+ 0%{scale: 1.0;}
+ 50% {scale: 1.02;}
+ 100% {scale: 1.0;}
+}
     .myd{
         font-family: 'Comicy';
         font-size: 2vw;

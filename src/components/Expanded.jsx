@@ -2,10 +2,10 @@ import { useState } from 'react';
 import './Expanded.css';
 export default function Expandable() {
   const [open, setOpen] = useState(false);
-
+  const [animationActive, setAnimationActive] = useState(false);
   return (
     <div >
-      <div onClick={() => setOpen(!open)}  className="Name">
+      <div onClick={() => setOpen(!open) || setAnimationActive(!animationActive)}  className={`Name ${animationActive ? "animate" : ""}` }onAnimationEnd={() => setAnimationActive(false)} >
         Filip Jankowski
 
         <p className="funkybutton">Click </p>

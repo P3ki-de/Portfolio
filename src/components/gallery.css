@@ -17,12 +17,12 @@
 
 @media(max-width: 768px) {
     .images{
-        width: 35vw;
+        width: 35vh;
         height: 48vh;
         margin-left: 1vh;
         margin-top: 3vh;
         display: grid;
-        gid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gid-template-columns: repeat(auto-fill, minmax(150px, 2fr));
     
         &:hover{
             transform: scale(0.96);
