@@ -11,6 +11,7 @@
     margin:2vh;
 }
 
+
 .funkybutton {
 
     font-family: 'Comicy';
@@ -23,4 +24,14 @@
     font-size: 2vh;
     text-align: center;
     margin: 2vh;
+    &:hover {
+        color: #252025;
+        scale: 1.1;
+        transition: all 0.5s ease;
+    }
+    &:not(hover){
+        color: black;
+        scale: 1;
+        transition: all 0.5s ease;
+    }
 }

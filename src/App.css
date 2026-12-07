@@ -27,4 +27,14 @@
     font-family: 'Grafitti';
     font-size: 5vh;
     text-align: center;
+    &:hover {
+        color: #252025;
+        scale: 1.1;
+        transition: all 0.5s ease;
+    }
+    &:not(hover){
+        color: black;
+        scale: 1;
+        transition: all 0.5s ease;
+    }
 }
