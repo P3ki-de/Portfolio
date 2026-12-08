@@ -1,0 +1,29 @@
+/*All the code taken from https://reactbits.dev/text-animations/text-loop?ribbonColor=43424d !!!!!*/
+
+
+.text-loop {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'GRAFITTI';
+}
+
+.text-loop--draggable {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.text-loop-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.text-loop-text {
+  user-select: none;
+}
+
+.text-loop-measure {
+  visibility: hidden;
+  pointer-events: none;
+}

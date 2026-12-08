@@ -2,7 +2,6 @@ import Gallery from './components/Gallery.jsx';
 import Expandable from './components/Expanded.jsx';
 import './App.css';
 
-
 function App() {
 
 
@@ -13,8 +12,7 @@ function App() {
                 <Expandable />
             </div>
             <div className="Portfolio">
-                <p className="Psign">Portfolio</p>
-
+                  <p className="Psign">Portfolio</p>
                 <Gallery />
             </div>
       </div>

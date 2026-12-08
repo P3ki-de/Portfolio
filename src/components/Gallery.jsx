@@ -13,7 +13,7 @@ export default function Gallery() {
     return (
         <div classname="Main">
             {Object.values(images).map((image, index) => (
-                <img key={index} src={image} alt={`Photo ${index + 1}`} className="images" />
+                <img key={index} src={image} alt={`Photo ${index + 1}`} className="images" loading="lazy" />
             ))}
         </div>
     );
